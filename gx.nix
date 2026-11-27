@@ -48,12 +48,12 @@
 }:
 stdenv.mkDerivation (finalAttrs: {
   pname = "opera-gx";
-  version = "140.0.6074.48";
+  version = "140.0.6074.73";
 
   src = fetchurl {
     #url = "${"https://get.geo.opera.com/pub/opera/desktop"}/${finalAttrs.version}/linux/opera-stable_${finalAttrs.version}_amd64.deb";
     url = "https://download3.operacdn.com/ftp/pub/opera_gx/${finalAttrs.version}/linux/opera-gx-stable_${finalAttrs.version}_amd64.deb";
-    hash = "sha256-Tdx6IsqVU3GT8+KIxQ/Gw0+kus5U9OZNLfZx8zK6zxs=";
+    hash = "sha256-OlPK+bKbdG8hVyKFX6WSFLHez/SYpeN7rXw9OkkyZVI=";
   };
   nativeBuildInputs = [
     dpkg
