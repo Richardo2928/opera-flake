@@ -4,7 +4,7 @@
 set -euo pipefail
 
 info() { echo -e "\e[32m[INFO]\e[0m $*"; }
-warn() { echo -e "\e[33m[WARN]\e[0m $*"; }
+warn() { echo -e "\e[33m[WARN]\e[0m $*" >&2; }
 
 # ==========================================
 # Hash validation
